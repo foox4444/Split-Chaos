@@ -1,5 +1,5 @@
 #Split Chaos (WOWWWW):
-Split Chaos is a two-player game that has a split screen and split controls.
+Split Chaos is a two-player game that has a split screen and split controls. It was made using Python, PyInstaller, and VS Code.
 
 #How to play the game: 
 The first player (banana) uses the left and right arrow keys plus the "W" key.
