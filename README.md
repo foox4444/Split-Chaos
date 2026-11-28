@@ -1,4 +1,4 @@
-#Split Chaos
+Split Chaos (WOWWWW):
 Split Chaos is a two-player game that has a split screen and split controls.
 
 How to play the game: 
