@@ -6,7 +6,7 @@ You can go back to the main menu by pressing "Esc".
 How to get the game:
 Download the .exe file from the release to play the game. After that, open the file to start playing.
 
-<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/6c3da55a-fafc-4c10-89f1-49ce24b65314" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/6c3da55a-fafc-4c10-89f1-49ce24b65314" />
 
 
 The stuff I didn't make that I used / inspo:
