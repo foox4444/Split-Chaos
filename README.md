@@ -13,6 +13,9 @@ Download the .exe file from the release to play the game. After that, open the f
 
 
 #The stuff I didn't make that I used / inspo:
-main menu background : https://pin.it/2EqDnrhCp
-apple player : https://pin.it/1cWSOqjWW
-banana player : https://pin.it/2Pv9yFwlp
+main menu background: https://pin.it/2EqDnrhCp
+apple player: https://pin.it/1cWSOqjWW
+banana player: https://pin.it/2Pv9yFwlp
+
+#AI disclosure:
+I used it for debugging.
