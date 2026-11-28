@@ -6,7 +6,8 @@ You can go back to the main menu by pressing "Esc".
 How to get the game:
 Download the .exe file from the release to play the game. After that, open the file to start playing.
 
-<img width="300" height="200" alt="Screenshot 2026-11-16 170745" src="https://github.com/user-attachments/assets/8c13ee7c-9035-4e4b-ad47-35ce915741d5" />
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/6c3da55a-fafc-4c10-89f1-49ce24b65314" />
+
 
 The stuff I didn't make that I used / inspo:
 main menu background : https://pin.it/2EqDnrhCp
