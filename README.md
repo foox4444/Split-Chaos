@@ -1,8 +1,11 @@
+#Split Chaos
 Split Chaos is a two-player game that has a split screen and split controls.
+
 How to play the game: 
 The first player (banana) uses the left and right arrow keys plus the "W" key.
 The second player (apple) uses the keys "A" and "D" and the up arrow key.
 You can go back to the main menu by pressing "Esc". 
+
 How to get the game:
 Download the .exe file from the release to play the game. After that, open the file to start playing.
 
