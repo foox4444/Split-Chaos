@@ -7,6 +7,7 @@ The second player (apple) uses the keys "A" and "D" and the up arrow key.
 You can go back to the main menu by pressing "Esc". 
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/6c3da55a-fafc-4c10-89f1-49ce24b65314" />
+
 # Getting the game:
 Install:
 If you haven't installed Python, download it from python.org.
